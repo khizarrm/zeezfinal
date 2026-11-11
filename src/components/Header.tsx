@@ -12,6 +12,7 @@ const NAV_LINKS = [
   { to: '/about', label: 'About' },
   { to: '/projects', label: 'Portfolio' },
   { to: '/services', label: 'Services' },
+  { to: '/book-a-call', label: 'Book a Call' },
   { to: '/contact', label: 'Contact' },
 ] as const;
 
@@ -96,6 +97,7 @@ function Header({ onContactClick }: HeaderProps) {
         <div className="hidden sm:flex items-center gap-8">
           {renderItem(NAV_LINKS[2], 'desktop')}
           {renderItem(NAV_LINKS[3], 'desktop')}
+          {renderItem(NAV_LINKS[4], 'desktop')}
         </div>
 
         <div className="sm:hidden w-8" aria-hidden />
@@ -142,3 +144,4 @@ function Header({ onContactClick }: HeaderProps) {
 }
 
 export default Header;
+

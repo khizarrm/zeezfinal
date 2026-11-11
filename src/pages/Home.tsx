@@ -115,6 +115,12 @@ function Home() {
         >
           View Portfolio
         </Link>
+        <Link
+          to="/book-a-call"
+          className="ml-6 inline-block font-outfit text-sm tracking-wide text-primary border-b border-primary/40 pb-0.5 hover:border-primary transition-colors"
+        >
+          Book a Call
+        </Link>
       </motion.section>
 
       {/* Two-Column Image Grid — same width as hero */}
@@ -289,3 +295,4 @@ function Home() {
 }
 
 export default Home;
+
