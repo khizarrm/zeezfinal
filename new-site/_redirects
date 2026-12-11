@@ -1,5 +1,3 @@
-/projects /#page-work 302
-/about /#page-about 302
-/services /#page-services 302
-/contact /#page-contact 302
-/book-a-call /#page-discuss 302
+/page-studio /about 301
+/page-process /services 301
+/projects/* /index.html 200
